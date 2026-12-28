@@ -1,12 +1,12 @@
 {
-  "background_color": "#ffffff",
+  "background_color": "#000000",
   "description": "iPadで広げて文字を書くノートです。",
   "display": "standalone",
   "icons": [
     {
       "purpose": "any",
       "sizes": "any",
-      "src": "icons/icon.svg",
+      "src": "icons/icon.svg?v=3",
       "type": "image/svg+xml"
     }
   ],
@@ -15,5 +15,5 @@
   "scope": ".",
   "short_name": "ノート",
   "start_url": ".",
-  "theme_color": "#ffffff"
+  "theme_color": "#000000"
 }
